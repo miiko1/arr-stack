@@ -31,7 +31,7 @@ x-healthcheck-defaults: &healthcheck-defaults
 services:
   prowlarr:
     <<: *service-defaults
-    image: ${PROWLARR_IMAGE:-lscr.io/linuxserver/prowlarr@sha256:45117ba8439e2337a92ffe38a451a4dafc0be771754d05d88cdf102419d09646}
+    image: ${PROWLARR_IMAGE:-lscr.io/linuxserver/prowlarr@sha256:1aa1afd6c10534389d0659d61108d9a5a983dff0e7e03e39c93b53a64c2df0e0}
     environment: *lsio-environment
     volumes:
       - type: volume
@@ -45,7 +45,7 @@ services:
 
   radarr:
     <<: *service-defaults
-    image: ${RADARR_IMAGE:-lscr.io/linuxserver/radarr@sha256:044788f5508b7f67a3e0368cdd142c77c4d4cd5aec2efaba53e1a68b6b6231e7}
+    image: ${RADARR_IMAGE:-lscr.io/linuxserver/radarr@sha256:07d984c203ea7f124d7382cf8155b3a84737f2d7877447259c9d20b69702d994}
     environment: *lsio-environment
     volumes:
       - type: volume
@@ -62,7 +62,7 @@ services:
 
   jellyfin:
     <<: *service-defaults
-    image: ${JELLYFIN_IMAGE:-lscr.io/linuxserver/jellyfin@sha256:b10044530553b2506f06279bf0b5223f9534f434f87a277da4b8fa8ac386cb58}
+    image: ${JELLYFIN_IMAGE:-lscr.io/linuxserver/jellyfin@sha256:56ebae1f05cf14eee21da9321bc7e00f68c3522ac47091adb38b6104182710b9}
     environment: *lsio-environment
     volumes:
       - type: volume
@@ -79,7 +79,7 @@ services:
 
   sonarr:
     <<: *service-defaults
-    image: ${SONARR_IMAGE:-lscr.io/linuxserver/sonarr@sha256:339814bbf50599ac3b59077c252f29833d0138b59a062d0e82ce37bdc7f04f86}
+    image: ${SONARR_IMAGE:-lscr.io/linuxserver/sonarr@sha256:cc6192b35a9e29b784f7ea5f5d0aed048efbecc31289283c502814c51cb56ec7}
     environment: *lsio-environment
     volumes:
       - type: volume
